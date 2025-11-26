@@ -1,0 +1,443 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Faculty+Glyphic&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Faculty+Glyphic&display=swap');
+  
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    height: 100vh;
+    width: 100%;
+    background-image:linear-gradient(rgba(0, 0, 0, 0.4),rgba(0, 0, 0, 0.4)),url(pree-5.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+}
+.LOg{
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: white;
+    font-size: 26px;
+    
+}
+.LOg:hover{
+    color: rgb(108, 80, 19);
+    transition: 1s;
+}
+.log{
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: 1.1px;
+    margin-bottom: 15px;
+    color: white;
+    font-size: 17px;
+}
+.log:hover{
+    color: rgb(108, 80, 19);
+    transition: 1s;
+    font-weight: 600;
+}
+nav li a{
+   color: rgb(253, 253, 253);
+   font-size: 16px;
+   margin: 10px;
+   font-family: 'poppins',sans-serif;
+   font-weight: 500;
+}
+nav li a:hover{
+    width: 100%;
+    color: aquamarine;
+    text-decoration: underline;
+    
+    transition: 1s;
+}
+.head-animate{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    width: 100%;
+}
+.head-animate h1{
+    font-size: 55px;
+    font-weight: 700;
+    color: rgb(250, 96, 7);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    position: relative;
+    animation: letteranimate  5s linear infinite;
+    
+}
+.head-animate p{
+    font-size: 55px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: rgb(243, 191, 35);
+    font-family: "Open Sans", sans-serif;
+    text-transform: uppercase;
+}
+.jumbotron{
+    background: transparent;
+    font-family: 'poppins',sans-serif;
+}
+.jumbotron h1{
+    text-transform:capitalize;
+    font-weight: 800;
+    font-size: 50px;
+    color: black;
+}
+.jumbotron p{
+    font-weight: 400;
+    font-style: normal;
+    color: black;
+    font-size: 19px;
+}
+.card{
+    width: 100%;
+    box-shadow: 0 2px 34px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+    transition:transform all 6s ease;
+}
+
+.card img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    transition: 3s;
+}
+.card img:hover{
+    transform: scale(1.1);
+}
+.card-content{
+    padding: 20px; 
+}
+.card-content h1{
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+    font-family: 'poppins',sans-serif;
+}
+.card-content p{
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+    font-family: 'poppins',sans-serif;
+}
+.card button{
+    display: inline-block;
+    background-color: #56b9fc9b;
+    border: none;
+    box-shadow: 0 2px 3px rgba(0, 0, 0, 0.3);
+}
+.card button:hover{
+    background-color: #0c94ee5a;
+}
+.card button h6{
+    color: #000;
+    font-weight: 600;
+
+}
+
+  /* carousel */
+
+  
+.carousel-item{
+    height: 100vh;
+    min-height: 300px;
+    background: no-repeat scroll center scroll;
+    -webkit-background-size:cover;
+    background-size:cover ;
+}
+.carousel-item::before{
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #000;;
+    opacity:0.7;
+}
+.carousel-caption{
+    margin:190px;
+    padding-left: 80px;
+    padding-right: 80px;
+    
+}
+.carousel-caption h5{
+    position: relative;
+    letter-spacing: 12px;
+    font-size: 6em;
+    font-weight: 700;   
+    color:  rgb(243, 191, 35);
+    text-transform: uppercase;
+    font-family: 'poppins',sans-serif;
+    -webkit-box-reflect:below 1px linear-gradient(transparent,rgb(0, 0, 0,0.5));
+    line-height: 0.70em;
+    outline: none;
+    animation: letteranimate  5s linear infinite;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+}
+@keyframes letteranimate{
+    0%,18%,20%,50.1%,60%,65.1%,80%,90.1%,92%{
+        color:rgb(165, 243, 255) ;
+        text-shadow: none;
+    }
+    18.1%,20.1%,30%,50%,60.1%,65%,80.1%,90.1%,100%{
+        color:#f2f2f2 ;
+        text-shadow: 0 0 10px rgb(243, 191, 35),
+        0 0 20px rgb(165, 243, 255),
+        0 0 40px rgb(165, 243, 255),
+        0 0 80px rgb(165, 243, 255),
+        0 0 180px rgb(165, 243, 255)
+    }
+}
+.carousel-caption p{
+    font-size: 18px;
+    top: 1rem;
+}
+.mybody{
+    font-family: 'poppins',sans-serif;
+    position: relative;
+    font-weight: 400;
+    font-size: 15px;
+    margin-top: 50px;
+}
+.mybody .LOg{
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    
+}
+.mybody  .LOg:hover{
+    color: rgba(255, 183, 0, 0.918);
+    transition: 1s;
+}
+.mybody .log{
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: 1.1px;
+    margin-bottom: 15px;
+    color: black;
+    font-size: 17px;
+}
+.mybody .log:hover{
+    color: rgba(255, 183, 0, 0.918);
+    transition: 1s;
+    font-weight: 600;
+}
+ul{
+    padding: 0;
+    margin: 0;
+}
+li{
+    list-style: none;
+}
+a:focus,
+a:hover{
+    text-decoration: none;
+    outline: 0;
+}
+.mybody p{
+    font-size: 16px;
+    line-height: 30px;
+    color: white;
+    font-weight: 300;
+}
+h4{
+    font-family: 'poppins',sans-serif;
+    color: rgb(8, 8, 8);
+    margin: 0;
+    font-size: 25px;
+    font-weight: 700;
+    padding: 0;
+}
+a{
+    color: white;
+}
+.footer-big{
+    padding: 105px 0 65px 0;
+}
+.footer-big .footer-widget{
+    margin-bottom: 40px;
+}
+.footer--light{
+    background-color: #56b9fc9b;
+}
+.footer-big .footer-menu ul li a,
+.footer-big p,
+.footer-big ul li{
+    color: rgb(9, 9, 9);
+}
+.footer-menu{
+    padding-left:70px ;
+}
+.footer-menu ul li a{
+    font-size: 16px;
+    line-height: 35px;
+    -webkit-transition: 0.3s;
+    -o-transition: 0.3s;
+    transition: 3s;
+}
+.footer-menu ul li a:hover{
+    color: brown;
+}
+.footer-widget-title{
+    line-height: 30px;
+    margin-bottom: 10px;
+    font-weight: 700;
+    font-size: 27px;
+}
+.mini-footer{
+    text-align: center;
+    padding: 32px 0;
+}
+.medias{
+    display: flex;
+    flex-direction: column;
+    font-size: 30px;
+}
+.mini-footer p{
+    margin: 0;
+    line-height: 30px;
+    font-size: 17px;
+    background-color: rgba(64, 69, 74, 0.388);
+    color: black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:425px){
+    .head-animate h1{
+        font-size: 30px;
+        font-weight: 700;
+        color: rgb(243, 191, 35);
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        text-transform: uppercase;
+        position: relative;
+        animation: letteranimate  5s linear infinite;
+    }
+    
+.head-animate{
+    position: absolute;
+    top: 70%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    width: 100%;
+}
+  
+.carousel-item{
+    height: 100%;
+    min-height: 50px;
+    background: no-repeat scroll center scroll;
+    -webkit-background-size:cover;
+    background-size:cover ;
+}
+.carousel-item::before{
+    content: "";
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #000;;
+    opacity:0.7;
+}
+.carousel-caption{
+    margin:30px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+.carousel-caption h5{
+    font-size: 5px;
+    margin-bottom: 30px;
+}
+}
+
+@media (max-width:795px){
+    .carousel-item{
+        height: 100%;
+        min-height: 20px;
+        background: no-repeat scroll center scroll;
+        -webkit-background-size:cover;
+        background-size:cover ;
+    }   
+    .carousel-caption h5{
+        font-size: 35px;
+        margin-bottom: 30px;
+    }
+    
+.jumbotron h1{
+    text-transform:capitalize;
+    font-weight: 700;
+    font-size: 30px;
+    margin-top: ;
+    color: black;
+}
+.jumbotron p{
+    font-weight: 400;
+    font-style: normal;
+    color: black;
+    font-size: 19px;
+}
+}

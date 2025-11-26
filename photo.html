@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <link rel="stylesheet" href="photo.css">
+</head>
+<body>
+    <div class="photo-body">
+        <div class="container">
+          <div class="slide">
+            <div class="item" style="background-image: url(pree-5.jpg);">
+                <div class="content">
+                    <div class="name">Petra</div>
+                    <div class="des">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores, quaerat?</div>
+                    <button>see more</button>
+                </div>
+             </div>
+             <div class="item" style="background-image: url(pexels-amr-saleh-467591-3958516.jpg);">
+                <div class="content">
+                    <div class="name">pyramid</div>
+                    <div class="des">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores, quaerat?</div>
+                    <button>see more</button>
+                </div>
+             </div>
+             <div class="item" style="background-image: url(prr-1.jpg);">
+                <div class="content">
+                    <div class="name">Chichén Itzá</div>
+                    <div class="des">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores, quaerat?</div>
+                    <button>see more</button>
+                </div>
+             </div>
+             <div class="item" style="background-image: url(old-stone-wall-tourists-near-it-with-blue-sky_181624-27307.jpg);">
+                <div class="content">
+                    <div class="name">Stonehenge</div>
+                    <div class="des">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores, quaerat?</div>
+                    <button>see more</button>
+                </div>
+             </div>
+             <div class="item" style="background-image: url(freepik-1.jpg);">
+                <div class="content">
+                    <div class="name">Tej-Mehal</div>
+                    <div class="des">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores, quaerat?</div>
+                    <button>see more</button>
+                </div>
+             </div>
+             <div class="item" style="background-image: url(tropical-hawaii-landscape-with-mountain-view_23-2149082952.jpg);">
+                <div class="content">
+                    <div class="name">Macchu-picchu</div>
+                    <div class="des">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores, quaerat?</div>
+                    <button>see more</button>
+                </div>
+             </div>
+             <div class="item" style="background-image: url(melanie-van-leeuwen-83771-1920x1280.jpg);">
+                <div class="content">
+                    <div class="name">colosseum</div>
+                    <div class="des">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores, quaerat?</div>
+                    <button>see more</button>
+                </div>
+             </div>
+             <div class="item" style="background-image: url(travelling-china_8327-75.jpg);">
+                <div class="content">
+                    <div class="name">Great-wall</div>
+                    <div class="des">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Asperiores, quaerat?</div>
+                    <button>see more</button>
+                </div>
+             </div>
+          </div>  
+          <div class="button">
+            <button class="prev"><i class="fa-solid fa-arrow-left-long"></i></button>
+            <button class="next"><i class="fa-solid fa-arrow-right-long"></i></button>
+        </div> 
+        </div>
+      </div>
+</body>
+</html>
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-Fy6S3B9q64WdZWQUiU+q4/2Lc9npb8tCaSX9FK7E8HnRr0Jz8D6OP9dO5Vg3Q9ct" crossorigin="anonymous"></script>
+
+
+
+
+
+
+<script>
+    let next = document.querySelector('.next')
+    let prev = document.querySelector('.prev')
+
+    next.addEventListener('click',function(){
+        let items = document.querySelectorAll('.item')
+        document.querySelector('.slide').appendChild(items[0])
+    })
+
+    prev.addEventListener('click',function(){
+        let items = document.querySelectorAll('.item')
+        document.querySelector('.slide').prepend(items[items.length-1])
+    })
+</script>

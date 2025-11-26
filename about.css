@@ -1,0 +1,305 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header{
+    height: 100vh;
+    width: 100%;
+    background-image:linear-gradient(rgba(0, 0, 0, 0.6),rgba(0, 0, 0, 0.5)),url(pexels-rpnickson-2559941.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+}
+.LOg{
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: white;
+    font-size: 26px;
+    
+}
+.LOg:hover{
+    color: rgb(108, 80, 19);
+    transition: 1s;
+}
+.log{
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: 1.1px;
+    margin-bottom: 15px;
+    color: white;
+    font-size: 17px;
+}
+.log:hover{
+    color: rgb(108, 80, 19);
+    transition: 1s;
+    font-weight: 600;
+}
+nav li a{
+   color: rgb(253, 253, 253);
+   font-size: 16px;
+   margin: 10px;
+   font-family: 'poppins',sans-serif;
+   font-weight: 500;
+}
+nav li a:hover{
+    width: 100%;
+    color: aquamarine;
+    text-decoration: underline;
+    
+    transition: 1s;
+}
+.head-animate{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+    width: 100%;
+}
+.head-animate h1{
+    font-size: 75px;
+    font-weight: 700;
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    position: relative;
+    animation: letteranimate   1s ease-in-out 0.3s 1 forwards; 
+}
+.head-animate p{
+    font-size: 40px;
+    font-weight: 700;
+    color: white;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-transform: capitalize;
+
+    margin-bottom: 10px;
+    position: relative;
+    animation: letteranimate   1s ease-in-out 0.6s 1 forwards;    
+}
+
+@keyframes letteranimate{
+    from{
+        opacity: 0;
+        transform: translate(0, 100px);
+        filter: blur(32px);
+    }
+     to{
+        opacity: 1;
+        transform: translate(0);
+        filter: blur(0);
+    }
+}
+.about-Hist{
+    width: 100%;
+    border-radius: 3px;
+    font-family: 'poppins',sans-serif;
+  
+}.about-Hist p{
+   line-height: 30px;
+   font-size: 15px;
+   font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+
+.mybody{
+    font-family: 'poppins',sans-serif;
+    position: relative;
+    font-weight: 400;
+    font-size: 15px;
+    margin-top: 50px;
+   
+}
+.mybody .LOg{
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: rgb(0, 0, 0);
+    font-size: 30px;
+    
+}
+.mybody  .LOg:hover{
+    color: rgba(255, 183, 0, 0.918);
+    transition: 1s;
+}
+.mybody .log{
+    text-transform: uppercase;
+    font-weight: 500;
+    letter-spacing: 1.1px;
+    margin-bottom: 15px;
+    color: black;
+    font-size: 17px;
+}
+.mybody .log:hover{
+    color: rgba(255, 183, 0, 0.918);
+    transition: 1s;
+    font-weight: 600;
+}
+ul{
+    padding: 0;
+    margin: 0;
+}
+li{
+    list-style: none;
+}
+a:focus,
+a:hover{
+    text-decoration: none;
+    outline: 0;
+}
+.mybody p{
+    font-size: 16px;
+    line-height: 30px;
+    color: white;
+    font-weight: 300;
+}
+h4{
+    font-family: 'poppins',sans-serif;
+    color: rgb(8, 8, 8);
+    margin: 0;
+    font-size: 25px;
+    font-weight: 700;
+    padding: 0;
+}
+a{
+    color: white;
+}
+.footer-big{
+    padding: 105px 0 65px 0;
+}
+.footer-big .footer-widget{
+    margin-bottom: 40px;
+}
+.footer--light{
+    width: 100%;
+    background-color: #56b9fc9b;
+}
+.footer-big .footer-menu ul li a,
+.footer-big p,
+.footer-big ul li{
+    color: rgb(9, 9, 9);
+}
+.footer-menu{
+    padding-left:70px ;
+}
+.footer-menu ul li a{
+    font-size: 16px;
+    line-height: 35px;
+    -webkit-transition: 0.3s;
+    -o-transition: 0.3s;
+    transition: 3s;
+}
+.footer-menu ul li a:hover{
+    color: brown;
+}
+.footer-widget-title{
+    line-height: 30px;
+    margin-bottom: 10px;
+    font-weight: 700;
+    font-size: 27px;
+}
+.mini-footer{
+    text-align: center;
+    padding: 32px 0;
+}.medias{
+    display: flex;
+    flex-direction: column;
+    font-size: 30px;
+}
+.mini-footer p{
+    margin: 0;
+    line-height: 30px;
+    font-size: 17px;
+    background-color: rgba(64, 69, 74, 0.388);
+    color: black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:425px){
+    .head-animate h1{
+        font-family: "Bebas Neue", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 50px;
+        color: white;
+    }
+    .head-animate p{
+        font-family: "Bebas Neue", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 30px;
+        color: white;
+    }
+    .about-Hist{
+    margin: 0;
+    width:100%;
+    background-color: rgba(187, 187, 179, 0.238);
+    border-radius: 3px;
+    }
+.about-Hist h2{
+    font-size: 30px;
+    font-weight: 400;
+    font-family: "Bebas Neue", sans-serif;
+    margin-left: 10px;
+}
+.about-Hist p{
+   margin-left: 15px;
+}
+}
